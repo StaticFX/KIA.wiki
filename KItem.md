@@ -1,5 +1,7 @@
 KItems are a wrapper calls for the default ItemStack in bukkit, giving some more utility functions and most importantly are saved using NBT Data.
 
+## Building
+
 To create a new item you can use the kItem builder method like the following:
 ```kotlin
 val item = kItem(Material.PAPER, 1) {}
