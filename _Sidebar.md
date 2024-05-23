@@ -1,3 +1,5 @@
+# [Introduction]()
+
 ## Inventories
 - [KInventory](https://github.com/StaticFX/KIA/wiki/KInventory)
 - KPageInventory - WIP
