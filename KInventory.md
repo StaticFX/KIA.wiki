@@ -1,6 +1,6 @@
 ### Relevant pages
 - [KItem](https://github.com/StaticFX/KIA/wiki/KItem)
-- KRow
+- [KRow](https://github.com/StaticFX/KIA/wiki/KRow)
 - Animations
 # Building an Inventory
 
