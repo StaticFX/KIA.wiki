@@ -10,3 +10,8 @@
 
 ## Utility
 - [Animation](https://github.com/StaticFX/KIA/wiki/Animations)
+
+
+# Introduction
+
+KIA is a inventory manager api, which intend is to be as programer friendly as possible, and make paper inventory management easier and a blessing to use.
