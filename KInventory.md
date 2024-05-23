@@ -32,7 +32,7 @@ Items can be set using 2 ways.
 
 ## Usage of animations
 
-To learn about the concept of animations take a look at here.
+To learn about the concept of animations take a look at [here](https://github.com/StaticFX/KIA/wiki/Animations).
 
 Inside the inventory, you can set an openingAnimation, which will play as soon as the inventory is opened by a player. 
 Using the [isAnimating()](https://staticfx.github.io/KIA/-k-i-a/de.staticred.kia.animation/-animatable/is-animating.html?query=abstract%20fun%20isAnimating():%20Boolean) function you can also check if the inventory is currently inside an animation.
