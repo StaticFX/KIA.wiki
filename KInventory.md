@@ -1,7 +1,7 @@
 ### Relevant pages
 - [KItem](https://github.com/StaticFX/KIA/wiki/KItem)
 - [KRow](https://github.com/StaticFX/KIA/wiki/KRow)
-- Animations
+- [Animations](https://github.com/StaticFX/KIA/wiki/Animations)
 # Building an Inventory
 
 To build a default inventory, with default bukkit behaviour, you should use the kInventory builder method:
