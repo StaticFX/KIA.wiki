@@ -1,4 +1,4 @@
-# [Introduction]()
+# [Introduction](https://github.com/StaticFX/KIA/wiki)
 
 ## Inventories
 - [KInventory](https://github.com/StaticFX/KIA/wiki/KInventory)
