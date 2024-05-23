@@ -16,4 +16,11 @@ KIA provides some util functions, so you don't have to access the itemmeta, as o
 
 ## Event listeners
 
-To listen to the event 
+Currently, only the click event is modelled in KIA, to listen to the click event, you can use the onClick function, and pass your handler to the item like the following:
+```kotlin
+kItem.onClick { kItem, player ->
+    //do something
+}
+```
+
+This function will always be called, also when the event is cancelled by KIA. If other sources cancel the event with a higher priority, the event might not trigger.
