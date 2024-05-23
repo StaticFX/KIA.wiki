@@ -17,4 +17,12 @@ The rowlength of a KRow varies with the parent inventory. By default, there is n
 
 ### Translations to a parent inventory
 
-To actually translate a kRow into a kInventory, use the [setRow](https://staticfx.github.io/KIA/-k-i-a/de.staticred.kia.inventory/-inventory-content-container/set-row.html?query=abstract%20fun%20setRow(index:%20Int,%20row:%20KRow)) function of the kInventory. 
+To actually translate a kRow into a kInventory, use the [setRow](https://staticfx.github.io/KIA/-k-i-a/de.staticred.kia.inventory/-inventory-content-container/set-row.html?query=abstract%20fun%20setRow(index:%20Int,%20row:%20KRow)) function of the kInventory. The default implementations will then translate the row correctly into the inventory. 
+
+## Utilities
+
+Some helpful functions you can use are: 
+
+- [onClick](https://staticfx.github.io/KIA/-k-i-a/de.staticred.kia.inventory/-k-row/on-click.html)
+- [shift](https://staticfx.github.io/KIA/-k-i-a/de.staticred.kia.inventory/-k-row/shift.html)
+
