@@ -7,4 +7,4 @@
 - [KRow](https://github.com/StaticFX/KIA/wiki/KRow)
 
 ## Utility
-- [Animation](https://github.com/StaticFX/KIA/wiki/Animation)
+- [Animation](https://github.com/StaticFX/KIA/wiki/Animations)
