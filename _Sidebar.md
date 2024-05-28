@@ -2,7 +2,9 @@
 
 ## Inventories
 - [KInventory](https://github.com/StaticFX/KIA/wiki/KInventory)
-- KPageInventory - WIP
+- [KPageInventory](https://github.com/StaticFX/KIA/wiki/KPageInventory)
+  > [KPage](https://github.com/StaticFX/KIA/wiki/KPage)
+
 
 ## Item management
 - [KItem](https://github.com/StaticFX/KIA/wiki/KItem)
