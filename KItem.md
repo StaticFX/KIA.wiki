@@ -1,5 +1,9 @@
 KItems are a wrapper calls for the default ItemStack in bukkit, giving some more utility functions and most importantly are saved using NBT Data.
 
+## Known problems
+
+Currently, if you enable items to be dragged out of an inventory, using the DraggingMode.GLOBAL property, the items are not able to stack, due to their different kind of saved UUIDs. I am working on a implementation to fix this issue, in a future releas.
+
 ## Building
 
 To create a new item you can use the kItem builder method like the following:
