@@ -8,7 +8,7 @@ Here you will learn how to use KIA, to easier handle inventories and prevent boi
 
 To get a look on how inventories work look at here:
 - [KInventory](https://github.com/StaticFX/KIA/wiki/KInventory)
-- KPageInventory - WIP
+- [KPageInventory](https://github.com/StaticFX/KIA/wiki/KPageInventory)
 
 ### Items
 
