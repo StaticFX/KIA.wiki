@@ -8,7 +8,8 @@
 
 ## Item management
 - [KItem](https://github.com/StaticFX/KIA/wiki/KItem)
-- [KRow](https://github.com/StaticFX/KIA/wiki/KRow)
+  - [Custom Item Models](https://github.com/StaticFX/KIA/wiki/Custom_item_model)
+- [KRow](https://github.com/StaticFX/KIA/wiki/KRow)]
 
 ## Utility
 - [Animation](https://github.com/StaticFX/KIA/wiki/Animations)
